@@ -1,0 +1,5 @@
+anthropic>=0.42.0
+python-dotenv>=1.0.0
+rich>=13.0.0        # Pretty terminal output for demo/showcase
+fastapi>=0.115.0    # API server with SSE streaming
+uvicorn>=0.34.0     # ASGI server
